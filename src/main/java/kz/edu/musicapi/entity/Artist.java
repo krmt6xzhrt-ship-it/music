@@ -14,7 +14,8 @@ public class Artist {
     private String genre;
 
     // Конструктор по умолчанию
-    public Artist() {}
+    public Artist() {
+    }
 
     // Конструктор для создания
     public Artist(String name, String genre) {

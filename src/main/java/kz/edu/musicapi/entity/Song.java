@@ -21,7 +21,8 @@ public class Song {
     private Artist artist;
 
     // Конструктор по умолчанию
-    public Song() {}
+    public Song() {
+    }
 
     // Конструктор для удобства создания
     public Song(String title, String genre, Integer durationSec, Artist artist) {
