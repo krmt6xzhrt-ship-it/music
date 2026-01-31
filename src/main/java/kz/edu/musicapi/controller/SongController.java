@@ -1,7 +1,7 @@
 package kz.edu.musicapi.controller;
 
-import kz.edu.musicsapi.entity.Song;
-import kz.edu.musicsapi.repository.SongRepository;
+import kz.edu.musicapi.entity.Song;
+import kz.edu.musicapi.repository.SongRepository;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

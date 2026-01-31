@@ -1,6 +1,6 @@
-package kz.edu.musicsapi.repository;
+package kz.edu.musicapi.repository;
 
-import kz.edu.musicsapi.entity.Song;
+import kz.edu.musicapi.entity.Song;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface SongRepository extends JpaRepository<Song, Long> {

@@ -1,8 +1,9 @@
-package kz.edu.musicsapi.repository;
+package kz.edu.musicapi.repository;
 
-import kz.edu.musicsapi.entity.Artist;  // Импортируем класс Artist
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+import kz.edu.musicapi.entity.Artist;
 
+@Repository
 public interface ArtistRepository extends JpaRepository<Artist, Long> {
-    // Методы для работы с артистами
 }

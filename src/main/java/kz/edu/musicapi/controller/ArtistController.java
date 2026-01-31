@@ -1,7 +1,7 @@
 package kz.edu.musicapi.controller;
 
-import kz.edu.musicsapi.entity.Artist;  // Правильный импорт сущности
-import kz.edu.musicsapi.repository.ArtistRepository;  // Правильный импорт репозитория
+import kz.edu.musicapi.entity.Artist;  // Правильный импорт сущности
+import kz.edu.musicapi.repository.ArtistRepository;  // Правильный импорт репозитория
 import org.springframework.web.bind.annotation.*;  // Стандартный импорт для Spring MVC
 
 import java.util.List;

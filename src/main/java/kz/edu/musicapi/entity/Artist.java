@@ -1,4 +1,4 @@
-package kz.edu.musicsapi.entity;
+package kz.edu.musicapi.entity;
 
 import jakarta.persistence.*;
 

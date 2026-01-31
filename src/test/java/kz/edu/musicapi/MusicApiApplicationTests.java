@@ -9,5 +9,4 @@ class MusicApiApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
 }
